@@ -214,7 +214,7 @@ An advanced network and security toolkit under development, focused on practical
 
 ### Other Work
 
-[**SOC Playbook**](https://github.com/MostafaEssam/SOC-Playbook) — Security operations resources, SOC knowledge, and practical documentation.
+[**SOC Playbook**](https://github.com/0xMOSTAAA/SOC-Playbook-Task/blob/main/Simple%20SOC%20Playbook%20Task.md) — Security operations resources, SOC knowledge, and practical documentation.
 
 ## Professional Experience
 

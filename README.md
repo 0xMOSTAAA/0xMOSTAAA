@@ -1,139 +1,121 @@
 
-<div align="center">
+# Mostafa Essam
 
-# MOSTAFA ESSAM
-### `0xMOSTA`
+**R&D Intern @ GBG | Cybersecurity & Software Development**
 
-**R&D Cyber Security Engineer | Security Research | Enterprise Solutions**
+Computer Science graduate with a background in cybersecurity and software development. Interested in researching security technologies, evaluating enterprise solutions, and building practical proof of concepts.
 
-Researching security technologies, engineering practical solutions, and exploring the intersection of Cybersecurity and AI.
+Currently exploring AI security, LLM security, and the use of automation in enterprise security.
 
-<br/>
+[LinkedIn](https://www.linkedin.com/in/mostafa-essam-mosta-38a763257/) · [TryHackMe](https://tryhackme.com/p/0xMOSTA) · [YouTube](https://www.youtube.com/@mostaff3663/videos)
 
-[LinkedIn](https://www.linkedin.com/in/mostafa-essam-mosta-38a763257/) ·
-[TryHackMe](https://tryhackme.com/p/0xMOSTA) ·
-[YouTube](https://www.youtube.com/@mostaff3663/videos)
+## Background
 
-</div>
+My experience spans several areas of technology:
 
----
+- **Cybersecurity R&D:** Researching security products, evaluating technologies, and exploring enterprise security use cases at GBG.
+- **Security Operations:** Hands-on experience with SIEM platforms, security monitoring, incident response, and threat intelligence.
+- **Software Development:** Background in PHP, Laravel, Python, SQL, and backend development.
+- **Technical Education:** Previously worked as a Cybersecurity Tutor at AlGooru.
+- **Technical Leadership:** Led technical activities in cybersecurity student communities.
 
-## Profile
+## Technical Interests
 
-I'm a Computer Science graduate and R&D Cyber Security Engineer at **GBG**, working at the intersection of cybersecurity research, enterprise technologies, and solution engineering.
+Cybersecurity Research · SIEM Engineering · Incident Response · Digital Forensics · Threat Intelligence · Enterprise Security · Security Automation · AI Security · LLM Security · GRC
 
-My work and technical interests revolve around evaluating security platforms, exploring enterprise security architectures, developing proof of concepts, and investigating ways to turn technical capabilities into practical business solutions.
+## Technologies
 
-Beyond cybersecurity, I have a background in software development, technical education, and team leadership.
+**Microsoft Security**
 
-Currently expanding my knowledge in **AI Security**, particularly LLM security, AI-powered applications, and security automation.
+Defender XDR · Sentinel · Entra ID · Intune · Purview
 
-## What I Work On
+**SIEM & Security Platforms**
 
-| Area | Focus |
-|---|---|
-| Security R&D | Technology research, product evaluation, POCs, and solution design |
-| Enterprise Security | Microsoft Security ecosystem, SIEM platforms, and security architecture |
-| Security Engineering | Monitoring, incident response, threat intelligence, and infrastructure security |
-| Security Automation | Workflow orchestration, automated assessments, and security operations |
-| AI Security | LLM security, RAG applications, AI security risks, and enterprise AI |
-| GRC | ISO 27001, NIST CSF, security assessments, and compliance automation |
-
-## Technical Expertise
-
-**Enterprise Security & SIEM**
-
-`Microsoft Defender XDR` `Microsoft Sentinel` `Microsoft Entra ID` `Microsoft Intune` `Microsoft Purview` `Splunk` `IBM QRadar` `Elastic Stack` `Wazuh` `Security Onion`
-
-**Security Engineering**
-
-`SOC Operations` `DFIR` `Incident Response` `Threat Intelligence` `MITRE ATT&CK` `Network Security` `Identity & Access Management` `GRC` `ISO 27001`
+Splunk · IBM QRadar · Elastic Stack · Wazuh · Security Onion
 
 **Infrastructure & Networking**
 
-`Windows Server` `Active Directory` `Linux` `VMware` `GNS3` `pfSense` `Fortinet` `Palo Alto`
+Windows Server · Active Directory · Linux · VMware · GNS3 · pfSense · Fortinet · Palo Alto
 
 **Development & Automation**
 
-`Python` `Bash` `SQL` `PHP` `Laravel` `Docker` `n8n`
+Python · Bash · SQL · PHP · Laravel · Docker · n8n
 
-## Selected Projects & Research
+## Selected Work
 
-### Enterprise Security & SIEM Research
-Research and hands-on evaluation of enterprise SIEM and security platforms, including Microsoft Sentinel, Splunk, and IBM QRadar.
+**GRC Automation**
 
-### GRC Automation & AI Integration
-Developing an automation-oriented GRC workflow integrating security assessment results, compliance control mapping, and AI-assisted analysis.
+A proof of concept exploring automated security assessments, compliance mapping, and AI-assisted analysis using workflow automation.
 
-### Security Monitoring Lab
-Building a virtualized security environment integrating network segmentation, endpoint telemetry, centralized logging, and security monitoring tools.
+**SIEM Research & Evaluation**
 
-### NetGuard Pro
-An advanced network and security toolkit currently under development.
+Hands-on research and evaluation of enterprise SIEM platforms, including Splunk, IBM QRadar, and Microsoft Sentinel.
 
-### Security Learning & Technical Content
-Creating cybersecurity educational content and hands-on learning experiences through tutoring, technical workshops, and community activities.
+**Security Monitoring Lab**
 
-## Professional Experience
+A virtualized lab for experimenting with network security, endpoint telemetry, centralized logging, and security monitoring.
 
-**R&D Cyber Security Engineer — GBG**
-`May 2026 – Present`
+**SOC Playbook**
 
-- Research and evaluate cybersecurity technologies and enterprise security solutions.
-- Explore security products, architectures, and practical use cases.
-- Develop and assess proof of concepts.
-- Investigate security automation and emerging AI-driven solutions.
+A collection of practical SOC knowledge and security operations resources.
+
+[Repository](https://github.com/MostafaEssam/SOC-Playbook)
+
+**NetGuard Pro**
+
+An independently developed network and security toolkit currently in development.
+
+## Experience
+
+**R&D Intern — GBG**
+
+Cybersecurity research, technology evaluation, and proof-of-concept exploration.
 
 **Cybersecurity Tutor — AlGooru**
-`May 2024 – Present | Remote`
 
-- Deliver cybersecurity training and technical learning sessions.
-- Explain security concepts through practical examples and hands-on exercises.
+May 2024 – 2026
 
-**Software Engineer — Freelance**
+Delivered cybersecurity training and helped learners develop practical technical skills.
 
-- Software development and technical implementation across freelance projects.
+**Earlier Experience**
 
-## Community & Leadership
+SOC and cybersecurity internships at AMIT, WE INNOVATE, and Srida IT.
 
-**Technical Head & Founding Member — CyberCrew**
+Penetration Testing Internship — Instant Software Solutions.
 
-Technical leadership, knowledge sharing, and community development.
+Software Development Training — ITI.
 
-**Blue Team Leader — IEEE HTI Student Branch**
+Freelance Software Development.
 
-Leading blue-team technical activities and cybersecurity initiatives.
+## Community
+
+**IEEE HTI Student Branch**
+
+Blue Team Leader.
+
+**CyberCrew**
+
+Technical Head and Founding Member.
 
 **CyberQuest 2.0**
 
-Contributed to organizing a cybersecurity event in collaboration with IEEE EUI, with more than 150 attendees.
+Participated in organizing a cybersecurity event with IEEE EUI, attended by 150+ participants.
 
-## Education & Certifications
+## Education & Achievements
 
-**Education**
+B.Sc. in Computer Science — Higher Technological Institute (HTI).
 
-B.Sc. in Computer Science  
-Higher Technological Institute (HTI), Egypt.
-
-**Certifications & Achievements**
-
-- Microsoft Certified: Security Operations Analyst Associate (SC-200).
+- Microsoft SC-200 — Security Operations Analyst.
 - TryHackMe Top 1%.
 - TryHackMe SOC Level 1.
 - TryHackMe Pre Security.
 - TryHackMe Introduction to Cyber Security.
 - WE INNOVATE Cybersecurity Bootcamp.
 
-## Beyond Work
+## Contact
 
-I enjoy researching emerging technologies, building practical labs, mentoring aspiring cybersecurity professionals, and participating in technical communities.
+Email: mostafaessam11135@email.com
 
-My current learning direction is **AI Security Engineering**, with a focus on building a strong understanding of AI systems and their security challenges.
+LinkedIn: [mostafa-essam](https://www.linkedin.com/in/mostafa-essam-mosta-38a763257/)
 
----
-
-<div align="center">
-
-**Research · Engineer · Innovate**
-
-</div>
+TryHackMe: [0xMOSTA](https://tryhackme.com/p/0xMOSTA)

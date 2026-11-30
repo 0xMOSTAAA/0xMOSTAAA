@@ -1,121 +1,202 @@
 
+<div align="center">
+
 # Mostafa Essam
 
-**R&D Intern @ GBG | Cybersecurity & Software Development**
+### `0xMOSTA` &nbsp; / &nbsp; R&D Intern @ GBG
 
-Computer Science graduate with a background in cybersecurity and software development. Interested in researching security technologies, evaluating enterprise solutions, and building practical proof of concepts.
+**Cybersecurity · Research · Software Development**
 
-Currently exploring AI security, LLM security, and the use of automation in enterprise security.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mostafa-essam-mosta-38a763257/)
+[![GitHub](https://img.shields.io/badge/GitHub-0xMOSTA-181717?style=flat-square&logo=github)](https://github.com/0xMOSTA-FU)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Profile-C11111?style=flat-square&logo=tryhackme)](https://tryhackme.com/p/0xMOSTA)
+[![YouTube](https://img.shields.io/badge/YouTube-Channel-FF0000?style=flat-square&logo=youtube)](https://www.youtube.com/@mostaff3663/videos)
 
-[LinkedIn](https://www.linkedin.com/in/mostafa-essam-mosta-38a763257/) · [TryHackMe](https://tryhackme.com/p/0xMOSTA) · [YouTube](https://www.youtube.com/@mostaff3663/videos)
+</div>
 
-## Background
+<table>
+<tr>
+<td width="62%" valign="top">
 
-My experience spans several areas of technology:
+### Profile
 
-- **Cybersecurity R&D:** Researching security products, evaluating technologies, and exploring enterprise security use cases at GBG.
-- **Security Operations:** Hands-on experience with SIEM platforms, security monitoring, incident response, and threat intelligence.
-- **Software Development:** Background in PHP, Laravel, Python, SQL, and backend development.
-- **Technical Education:** Previously worked as a Cybersecurity Tutor at AlGooru.
-- **Technical Leadership:** Led technical activities in cybersecurity student communities.
+Computer Science graduate with experience across cybersecurity, software development, and technical education.
 
-## Technical Interests
+Currently an **R&D Intern at GBG**, involved in cybersecurity research and exploring enterprise security technologies and solutions.
 
-Cybersecurity Research · SIEM Engineering · Incident Response · Digital Forensics · Threat Intelligence · Enterprise Security · Security Automation · AI Security · LLM Security · GRC
+My technical background includes security operations, SIEM platforms, Microsoft security technologies, network infrastructure, and backend development.
 
-## Technologies
+</td>
+<td width="38%" valign="top">
+
+### Current Focus
+
+- Security Research & Development
+- Enterprise Security Solutions
+- SIEM Technologies
+- Security Automation
+- AI & LLM Security
+
+<br>
+
+**Based in:** Egypt
+
+**Achievement:** TryHackMe Top 1%
+
+</td>
+</tr>
+</table>
+
+## Technical Stack
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 **Microsoft Security**
 
-Defender XDR · Sentinel · Entra ID · Intune · Purview
+`Defender XDR` `Sentinel`
 
-**SIEM & Security Platforms**
+`Entra ID` `Intune` `Purview`
 
-Splunk · IBM QRadar · Elastic Stack · Wazuh · Security Onion
+**SIEM & Monitoring**
+
+`Splunk` `IBM QRadar`
+
+`Elastic` `Wazuh` `Security Onion`
+
+</td>
+<td width="50%" valign="top">
 
 **Infrastructure & Networking**
 
-Windows Server · Active Directory · Linux · VMware · GNS3 · pfSense · Fortinet · Palo Alto
+`Windows Server` `Active Directory`
+
+`Linux` `VMware` `GNS3`
+
+`pfSense` `Fortinet` `Palo Alto`
 
 **Development & Automation**
 
-Python · Bash · SQL · PHP · Laravel · Docker · n8n
+`Python` `Bash` `SQL`
 
-## Selected Work
+`PHP` `Laravel` `Docker` `n8n`
 
-**GRC Automation**
+</td>
+</tr>
+</table>
 
-A proof of concept exploring automated security assessments, compliance mapping, and AI-assisted analysis using workflow automation.
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,bash,php,laravel,mysql,docker,linux,git,github&theme=dark" alt="Development technologies"/>
+</div>
 
-**SIEM Research & Evaluation**
+## Selected Projects
 
-Hands-on research and evaluation of enterprise SIEM platforms, including Splunk, IBM QRadar, and Microsoft Sentinel.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Security Monitoring Lab**
+### GRC Automation
 
-A virtualized lab for experimenting with network security, endpoint telemetry, centralized logging, and security monitoring.
+An automation project exploring security assessments, compliance mapping, and AI-assisted analysis.
 
-**SOC Playbook**
+`n8n` `LLM` `ISO 27001` `NIST`
 
-A collection of practical SOC knowledge and security operations resources.
+</td>
+<td width="50%" valign="top">
 
-[Repository](https://github.com/MostafaEssam/SOC-Playbook)
+### SIEM Research
 
-**NetGuard Pro**
+Research and practical evaluation of enterprise SIEM solutions and their security monitoring capabilities.
 
-An independently developed network and security toolkit currently in development.
+`Splunk` `QRadar` `Microsoft Sentinel`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Security Monitoring Lab
+
+A virtualized environment for endpoint telemetry, centralized logging, network security, and monitoring.
+
+`VMware` `Sysmon` `Elastic` `pfSense`
+
+</td>
+<td width="50%" valign="top">
+
+### NetGuard Pro
+
+An advanced network and security toolkit under development.
+
+</td>
+</tr>
+</table>
+
+### Other Work
+
+[**SOC Playbook**](https://github.com/MostafaEssam/SOC-Playbook) — Practical SOC knowledge and security operations documentation.
 
 ## Experience
 
-**R&D Intern — GBG**
+| Position | Organization | Period |
+|:--|:--|:--|
+| R&D Intern | GBG | 2026 – Present |
+| Cybersecurity Tutor | AlGooru | May 2024 – Aug 2026 |
+| SOC / Cybersecurity Intern | AMIT · WE INNOVATE · Srida IT | Previous |
+| Penetration Testing Intern | Instant Software Solutions | Previous |
+| Software Development Training | ITI | Previous |
+| Software Engineer | Freelance | Independent |
 
-Cybersecurity research, technology evaluation, and proof-of-concept exploration.
+## Community & Leadership
 
-**Cybersecurity Tutor — AlGooru**
-
-May 2024 – 2026
-
-Delivered cybersecurity training and helped learners develop practical technical skills.
-
-**Earlier Experience**
-
-SOC and cybersecurity internships at AMIT, WE INNOVATE, and Srida IT.
-
-Penetration Testing Internship — Instant Software Solutions.
-
-Software Development Training — ITI.
-
-Freelance Software Development.
-
-## Community
+<table>
+<tr>
+<td width="50%" valign="top">
 
 **IEEE HTI Student Branch**
 
-Blue Team Leader.
+Blue Team Leader
+
+</td>
+<td width="50%" valign="top">
 
 **CyberCrew**
 
-Technical Head and Founding Member.
+Technical Head & Founding Member
 
-**CyberQuest 2.0**
+</td>
+</tr>
+<tr>
+<td colspan="2">
 
-Participated in organizing a cybersecurity event with IEEE EUI, attended by 150+ participants.
+**CyberQuest 2.0** — Cybersecurity event organized in collaboration with IEEE EUI, with 150+ attendees.
+
+</td>
+</tr>
+</table>
 
 ## Education & Achievements
 
-B.Sc. in Computer Science — Higher Technological Institute (HTI).
+**Higher Technological Institute (HTI)**
 
-- Microsoft SC-200 — Security Operations Analyst.
-- TryHackMe Top 1%.
-- TryHackMe SOC Level 1.
-- TryHackMe Pre Security.
-- TryHackMe Introduction to Cyber Security.
-- WE INNOVATE Cybersecurity Bootcamp.
+B.Sc. in Computer Science
 
-## Contact
+**Certifications & Training**
 
-Email: mostafaessam11135@email.com
+- Microsoft SC-200 — Security Operations Analyst
+- TryHackMe SOC Level 1
+- TryHackMe Pre Security
+- TryHackMe Introduction to Cyber Security
+- WE INNOVATE Cybersecurity Bootcamp
+- TryHackMe Top 1%
 
-LinkedIn: [mostafa-essam](https://www.linkedin.com/in/mostafa-essam-mosta-38a763257/)
+---
 
-TryHackMe: [0xMOSTA](https://tryhackme.com/p/0xMOSTA)
+<div align="center">
+
+**0xMOSTA**
+
+<sub>Research · Build · Secure</sub>
+
+</div>

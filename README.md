@@ -1,113 +1,139 @@
-# Mostafa Essam
-### R&D Intern @ GBG
 
-Cybersecurity Engineer interested in security research, enterprise security solutions, and emerging technologies.
+<div align="center">
 
-I focus on researching and evaluating cybersecurity technologies, exploring practical security solutions, and turning technical ideas into proof of concepts.
+# MOSTAFA ESSAM
+### `0xMOSTA`
 
-Currently exploring **AI Security**, with an interest in LLM security, security automation, and enterprise AI solutions.
+**R&D Cyber Security Engineer | Security Research | Enterprise Solutions**
 
----
+Researching security technologies, engineering practical solutions, and exploring the intersection of Cybersecurity and AI.
 
-## About Me
+<br/>
 
-- R&D Cyber Security Intern at **GBG**.
-- Cybersecurity Tutor at **AlGooru**.
-- Computer Science graduate from the **Higher Technological Institute (HTI)**.
-- Blue Team Leader at **IEEE HTI Student Branch**.
-- Technical Head and Founding Member of **CyberCrew**.
-- TryHackMe Top 1%.
-- Software Engineer Freelancer
+[LinkedIn](https://www.linkedin.com/in/mostafa-essam-mosta-38a763257/) ·
+[TryHackMe](https://tryhackme.com/p/0xMOSTA) ·
+[YouTube](https://www.youtube.com/@mostaff3663/videos)
+
+</div>
 
 ---
 
-## Areas of Interest
+## Profile
 
-- Cybersecurity Research & Development
-- Enterprise Security Solutions
-- SIEM & Security Operations
-- Incident Response & Digital Forensics
-- Threat Intelligence & MITRE ATT&CK
-- Security Automation
-- AI & LLM Security
-- GRC and Security Frameworks
+I'm a Computer Science graduate and R&D Cyber Security Engineer at **GBG**, working at the intersection of cybersecurity research, enterprise technologies, and solution engineering.
 
----
+My work and technical interests revolve around evaluating security platforms, exploring enterprise security architectures, developing proof of concepts, and investigating ways to turn technical capabilities into practical business solutions.
 
-## Technical Skills
+Beyond cybersecurity, I have a background in software development, technical education, and team leadership.
 
-**Security Platforms**
-- Microsoft Defender XDR
-- Microsoft Sentinel
-- Microsoft Entra ID
-- Microsoft Intune
-- Microsoft Purview
-- Splunk
-- IBM QRadar
-- Elastic Stack
-- Wazuh
-- Security Onion
+Currently expanding my knowledge in **AI Security**, particularly LLM security, AI-powered applications, and security automation.
 
-**Security Domains**
-- SIEM & Security Monitoring
-- Incident Response & DFIR
-- Threat Intelligence
-- MITRE ATT&CK
-- Network Security
-- Identity & Access Management
-- GRC & ISO 27001
+## What I Work On
 
-**Infrastructure & Development**
-- Windows Server & Active Directory
-- Linux
-- Firewalls: Fortinet & Palo Alto
-- Python, Bash, SQL
-- PHP
-- Laravel
+| Area | Focus |
+|---|---|
+| Security R&D | Technology research, product evaluation, POCs, and solution design |
+| Enterprise Security | Microsoft Security ecosystem, SIEM platforms, and security architecture |
+| Security Engineering | Monitoring, incident response, threat intelligence, and infrastructure security |
+| Security Automation | Workflow orchestration, automated assessments, and security operations |
+| AI Security | LLM security, RAG applications, AI security risks, and enterprise AI |
+| GRC | ISO 27001, NIST CSF, security assessments, and compliance automation |
 
----
+## Technical Expertise
 
-## Research & Hands-on Work
+**Enterprise Security & SIEM**
 
-My practical work and labs focus on:
+`Microsoft Defender XDR` `Microsoft Sentinel` `Microsoft Entra ID` `Microsoft Intune` `Microsoft Purview` `Splunk` `IBM QRadar` `Elastic Stack` `Wazuh` `Security Onion`
 
-- Evaluating SIEM platforms and enterprise security technologies.
-- Building and testing security monitoring environments.
-- Exploring security automation and workflow orchestration.
-- Working with Microsoft security technologies.
-- Researching AI security and LLM-based applications.
-- Exploring security assessment and compliance automation.
+**Security Engineering**
 
----
+`SOC Operations` `DFIR` `Incident Response` `Threat Intelligence` `MITRE ATT&CK` `Network Security` `Identity & Access Management` `GRC` `ISO 27001`
 
-## Certifications & Achievements
+**Infrastructure & Networking**
 
-- Microsoft SC-200 – Security Operations Analyst
-- TryHackMe Top 1%
-- TryHackMe SOC Level 1
-- TryHackMe Pre Security
-- TryHackMe Introduction to Cyber Security
+`Windows Server` `Active Directory` `Linux` `VMware` `GNS3` `pfSense` `Fortinet` `Palo Alto`
 
----
+**Development & Automation**
 
-## Education & Community
+`Python` `Bash` `SQL` `PHP` `Laravel` `Docker` `n8n`
+
+## Selected Projects & Research
+
+### Enterprise Security & SIEM Research
+Research and hands-on evaluation of enterprise SIEM and security platforms, including Microsoft Sentinel, Splunk, and IBM QRadar.
+
+### GRC Automation & AI Integration
+Developing an automation-oriented GRC workflow integrating security assessment results, compliance control mapping, and AI-assisted analysis.
+
+### Security Monitoring Lab
+Building a virtualized security environment integrating network segmentation, endpoint telemetry, centralized logging, and security monitoring tools.
+
+### NetGuard Pro
+An advanced network and security toolkit currently under development.
+
+### Security Learning & Technical Content
+Creating cybersecurity educational content and hands-on learning experiences through tutoring, technical workshops, and community activities.
+
+## Professional Experience
+
+**R&D Cyber Security Engineer — GBG**
+`May 2026 – Present`
+
+- Research and evaluate cybersecurity technologies and enterprise security solutions.
+- Explore security products, architectures, and practical use cases.
+- Develop and assess proof of concepts.
+- Investigate security automation and emerging AI-driven solutions.
+
+**Cybersecurity Tutor — AlGooru**
+`May 2024 – Present | Remote`
+
+- Deliver cybersecurity training and technical learning sessions.
+- Explain security concepts through practical examples and hands-on exercises.
+
+**Software Engineer — Freelance**
+
+- Software development and technical implementation across freelance projects.
+
+## Community & Leadership
+
+**Technical Head & Founding Member — CyberCrew**
+
+Technical leadership, knowledge sharing, and community development.
+
+**Blue Team Leader — IEEE HTI Student Branch**
+
+Leading blue-team technical activities and cybersecurity initiatives.
+
+**CyberQuest 2.0**
+
+Contributed to organizing a cybersecurity event in collaboration with IEEE EUI, with more than 150 attendees.
+
+## Education & Certifications
 
 **Education**
-- B.Sc. in Computer Science – Higher Technological Institute (HTI).
 
-**Community & Leadership**
-- Blue Team Leader – IEEE HTI Student Branch.
-- Technical Head & Founding Member – CyberCrew.
-- Cybersecurity Tutor – AlGooru.
+B.Sc. in Computer Science  
+Higher Technological Institute (HTI), Egypt.
+
+**Certifications & Achievements**
+
+- Microsoft Certified: Security Operations Analyst Associate (SC-200).
+- TryHackMe Top 1%.
+- TryHackMe SOC Level 1.
+- TryHackMe Pre Security.
+- TryHackMe Introduction to Cyber Security.
+- WE INNOVATE Cybersecurity Bootcamp.
+
+## Beyond Work
+
+I enjoy researching emerging technologies, building practical labs, mentoring aspiring cybersecurity professionals, and participating in technical communities.
+
+My current learning direction is **AI Security Engineering**, with a focus on building a strong understanding of AI systems and their security challenges.
 
 ---
 
-## Connect
+<div align="center">
 
-- **LinkedIn:** [Mostafa Essam](https://www.linkedin.com/in/mostafa-essam-mosta-38a763257/)
-- **TryHackMe:** [0xMOSTA](https://tryhackme.com/p/0xMOSTA)
-- **Email:** mostafaessam11135@email.com
+**Research · Engineer · Innovate**
 
----
-
-*Research. Build. Secure.*
+</div>
